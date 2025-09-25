@@ -1,0 +1,29 @@
+{
+  "name": "teknolojik-yemekler-pizza-spa",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.3",
+    "cypress": "^15.2.0",
+    "vite": "^4.2.0"
+  },
+  "description": "Teknolojik Yemekler - React SPA Pizza Sipariş Sistemi",
+  "main": "index.js",
+  "keywords": ["react", "pizza", "spa", "cypress", "axios"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.12.2",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.1"
+  }
+}
